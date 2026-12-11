@@ -2,14 +2,14 @@
 
 **Organize Smarter. Keep What Matters.**
 
-PhotoMind AI is an Android-first, privacy-focused digital storage management app. It helps users review and organize photos and videos with on-device AI.
+PhotoMind AI is an Android-first, privacy-focused digital storage management app. It is designed to help users review and organize photos and videos with on-device AI.
 
 ## Product principles
 
 - Google sign-in is required.
 - Photo and video analysis runs on the device.
-- No photo uploads, thumbnail uploads, OCR-text uploads, or sensitive-label uploads.
-- Scanning and organization work offline after initial authentication.
+- No photo, thumbnail, OCR text, or sensitive-label uploads.
+- Scanning and organization should work offline after initial authentication.
 - AI findings are suggestions; users review and decide.
 - No media is deleted automatically. Android system confirmation is required.
 
@@ -29,6 +29,7 @@ PhotoMind AI is an Android-first, privacy-focused digital storage management app
 - [Product specification](docs/PRODUCT_SPEC.md)
 - [Technical architecture](docs/TECHNICAL_ARCHITECTURE.md)
 - [Implementation and QA plan](docs/IMPLEMENTATION_PLAN.md)
+- [Android and Firebase setup](docs/ANDROID_SETUP.md)
 
 ## Android application ID
 
@@ -36,8 +37,10 @@ PhotoMind AI is an Android-first, privacy-focused digital storage management app
 
 ## Development status
 
-This repository currently contains the product and engineering foundation. The Android application implementation has not yet been scaffolded. Development work is being prepared on the `development` branch; `main` is kept separate.
+The `development` branch contains the initial Flutter source scaffold, Google sign-in flow, dashboard starter screen, Android MediaStore image-count bridge, and project documentation.
+
+The generated Flutter platform wrapper and Firebase project configuration still need to be completed locally. On-device classification, OCR, duplicate analysis, the Drift database, resumable scanning, and system-confirmed cleanup are planned next milestones and are not yet implemented.
 
 ## Privacy note
 
-The privacy requirements above are product requirements. They must be verified through implementation review and network testing before the app is released or makes production privacy claims.
+Privacy statements are product requirements and must be verified through implementation review and network testing before release. The current scaffold is not a production-ready privacy-validated release.
