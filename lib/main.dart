@@ -6,13 +6,13 @@ import 'app.dart';
 Future<void> main() async {
   WidgetsFlutterBinding.ensureInitialized();
 
-  // Firebase options are generated per environment with FlutterFire CLI.
-  // Until configured, the app launches in local preview mode.
+  var firebaseReady = false;
   try {
     await Firebase.initializeApp();
+    firebaseReady = true;
   } catch (_) {
-    // Authentication remains unavailable until Firebase is configured.
+    // The app remains in setup mode until Firebase is configured.
   }
 
-  runApp(const PhotoMindApp());
+  runApp(PhotoMindApp(firebaseReady: firebaseReady));
 }
